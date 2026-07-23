@@ -1,0 +1,66 @@
+.latest-jobs-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 24px;
+}
+
+.latest-jobs-header {
+  margin-bottom: 32px;
+}
+
+.section-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.latest-jobs-header h2 {
+  margin: 0 0 10px;
+  color: #111827;
+  font-size: 2rem;
+}
+
+.latest-jobs-header p {
+  max-width: 650px;
+  margin: 0;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.jobs-status {
+  padding: 30px 0;
+  color: #4b5563;
+  text-align: center;
+}
+
+.jobs-error {
+  color: #dc2626;
+}
+
+@media (max-width: 900px) {
+  .jobs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .latest-jobs-section {
+    padding: 50px 16px;
+  }
+
+  .latest-jobs-header h2 {
+    font-size: 1.65rem;
+  }
+
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+}

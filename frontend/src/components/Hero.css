@@ -1,0 +1,164 @@
+.hero {
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 50%, #eef2ff 100%);
+  padding: 90px 24px;
+}
+
+.hero-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1d4ed8;
+  padding: 8px 14px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #111827;
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+  color: #2563eb;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 22px auto 35px;
+  color: #6b7280;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.job-search-form {
+  display: flex;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 8px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.job-search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #111827;
+}
+
+.job-search-form input:first-child {
+  border-right: 1px solid #e5e7eb;
+}
+
+.job-search-form button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.job-search-form button:hover {
+  background-color: #1d4ed8;
+}
+
+.popular-searches {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.popular-searches span {
+  font-weight: 600;
+  color: #222;
+}
+
+.popular-searches button {
+  background: transparent;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.popular-searches button:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+.popular-searches > span {
+  font-weight: 600;
+  color: #374151;
+}
+
+.popular-searches button {
+  padding: 5px 10px;
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.popular-searches button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding: 60px 18px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .job-search-form {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .job-search-form input {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+  }
+
+  .job-search-form input:first-child {
+    border-right: 1px solid #e5e7eb;
+  }
+
+  .job-search-form button {
+    width: 100%;
+  }
+}

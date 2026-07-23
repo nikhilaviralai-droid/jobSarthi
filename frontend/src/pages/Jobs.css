@@ -1,0 +1,146 @@
+.all-jobs-page{
+    background:#f8fafc;
+    min-height:100vh;
+    padding:40px 0 60px;
+}
+
+.all-jobs-container{
+    max-width:1250px;
+    margin:auto;
+    padding:0 20px;
+}
+.all-jobs-header{
+    margin-bottom:35px;
+}
+
+.section-label{
+    display:inline-block;
+    color:#2563eb;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.all-jobs-header h1{
+    font-size:52px;
+    color:#0f172a;
+    margin-bottom:12px;
+}
+
+.all-jobs-header p{
+    color:#64748b;
+    font-size:20px;
+    margin-bottom:35px;
+}
+.job-search-bar{
+    margin-bottom:30px;
+}
+.quick-filters{
+    display:flex;
+    gap:15px;
+    margin:25px 0;
+}
+
+.quick-filters button{
+
+    border:none;
+    padding:12px 22px;
+    border-radius:30px;
+    cursor:pointer;
+
+    background:white;
+    color:#2563eb;
+    font-weight:600;
+
+    border:1px solid #dbeafe;
+
+    transition:.3s;
+}
+
+.quick-filters button:hover{
+    background:#2563eb;
+    color:white;
+}
+
+.active-filter{
+    background:#2563eb !important;
+    color:white !important;
+}
+.jobs-count{
+    display:block;
+    margin-top:20px;
+    color:#2563eb;
+    font-weight:700;
+    font-size:18px;
+}
+.active-search-text{
+    margin:15px 0 25px;
+    color:#475569;
+}
+.jobs-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(360px,1fr));
+
+    gap:28px;
+
+    margin-top:30px;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.page-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.page-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.page-btn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 10px;
+}
+
+.page-number {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #dbeafe;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.page-number:hover {
+  background: #eff6ff;
+}
+
+.page-number.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}

@@ -1,0 +1,97 @@
+.job-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+.job-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.job-title {
+  margin: 0 0 8px;
+  color: #111827;
+  font-size: 1.15rem;
+}
+
+.job-company {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.job-type {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.job-info {
+  margin: 22px 0;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+.job-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.fresher-badge {
+  background-color: #ecfdf5;
+  color: #047857;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.view-job-btn {
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.view-job-btn:hover {
+  background-color: #1d4ed8;
+}
+
+@media (max-width: 480px) {
+  .job-card {
+    padding: 18px;
+  }
+
+  .job-card-top {
+    flex-direction: column;
+  }
+
+  .job-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .view-job-btn {
+    width: 100%;
+  }
+}
