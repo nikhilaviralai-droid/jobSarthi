@@ -27,8 +27,8 @@ export const fetchJobs = createAsyncThunk(
     }
 
     const response = await fetch(
-      `http://localhost:5000/api/jobs?${params.toString()}`
-    );
+  `${import.meta.env.VITE_API_URL}/api/jobs?${params.toString()}`
+);
 
     if (!response.ok) {
       throw new Error("Failed to fetch jobs");

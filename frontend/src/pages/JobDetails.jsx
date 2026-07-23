@@ -21,7 +21,7 @@ useEffect(() => {
   const fetchJob = async () => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/jobs/${id}`
+        `${import.meta.env.VITE_API_URL}/api/jobs/${id}`
       );
 
       if (!response.ok) {
